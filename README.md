@@ -37,6 +37,12 @@ bash build.sh
 | 토글 단축키 | `Ctrl + Opt + Cmd + B` |
 | 끄기 | `Esc`를 1.5초 안에 3번 |
 | CLI | `black on` / `black off` / `black toggle` / `black status` / `black quit` |
+| 자동 켜기 | `black auto` (= `black auto on`) / `black auto off` / `black auto status` |
+
+`black auto`를 켜 두면 키보드/마우스 입력이 **3분** 동안 없을 때 자동으로 검게 됩니다.
+유휴 시간은 실제 하드웨어 입력만 세므로, 자동화 도구가 보내는 합성 입력이 있어도 3분이 지나면 켜집니다.
+해제는 수동으로 켰을 때와 같고(`Esc` 3번 등), 해제 후에는 다시 입력이 있었다가 3분간 멈춰야 또 켜집니다.
+auto 설정은 앱이 종료되면 꺼집니다.
 
 SSH 같은 원격 세션에서도 `black on`, `black off`로 제어할 수 있습니다
 (GUI 세션에 로그인된 상태여야 합니다).
